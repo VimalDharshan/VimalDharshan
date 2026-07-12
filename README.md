@@ -71,10 +71,10 @@ M.Tech in Data Science, Amrita School of AI, Coimbatore
 
 ### 📈 GitHub Activity
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vimal-dharshan&show_icons=true&theme=default&hide_border=true" height="165" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=vimal-dharshan&theme=default&hide_border=true" height="165" alt="GitHub streak stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=VimalDharshann&show_icons=true&theme=default&hide_border=true" height="165" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=VimalDharshan&theme=default&hide_border=true" height="165" alt="GitHub streak stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vimal-dharshan&theme=github-compact&hide_border=true" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VimalDharshann&theme=github-compact&hide_border=true" alt="Contribution graph" />
 </p>
 ---
