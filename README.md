@@ -59,22 +59,14 @@ M.Tech in Data Science, Amrita School of AI, Coimbatore
 
 ### 📈 GitHub Activity
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vimal-dharshan&show_icons=true&theme=default&hide_border=true" height="165" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=vimal-dharshan&theme=default&hide_border=true" height="165" alt="GitHub streak stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=VimalDharshan&show_icons=true&theme=default&hide_border=true" height="165" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=VimalDharshan&theme=default&hide_border=true" height="165" alt="GitHub streak stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vimal-dharshan&theme=github-compact&hide_border=true" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VimalDharshan&theme=github-compact&hide_border=true" alt="Contribution graph" />
 </p>
 
 ### 💻 Workspace Spec
 <img height="30" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/> <img height="30" src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white"/> <img height="30" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 
-### 📈 GitHub Activity
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VimalDharshann&show_icons=true&theme=default&hide_border=true" height="165" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=VimalDharshan&theme=default&hide_border=true" height="165" alt="GitHub streak stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VimalDharshann&theme=github-compact&hide_border=true" alt="Contribution graph" />
-</p>
 ---
