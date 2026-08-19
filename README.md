@@ -24,39 +24,6 @@ M.Tech in Data Science, Amrita School of AI, Coimbatore
 - **Development Tools**: VS Code, Zed, Antigravity, Jupyter Notebook, Git, GitHub
 - **Specializations**: Deep Learning, Machine Learning, Data Analysis, Data Engineering, System Design
 
-### 🚀 Featured Projects
-
-#### AI-Powered SaaS Platform — Vigoe AI
-*2025 – Present*
-- Building AI-driven dashboards and automation features for a business SaaS platform, including WhatsApp campaign management and analytics
-- Migrated core backend services to a Fastify-based architecture for improved performance and maintainability
-- Designed and shipped an interactive 3D landing page (WebGL shader effects, particle systems, scroll-based animation)
-- Technologies: React, TypeScript, Node.js, Fastify, AWS DynamoDB
-
-#### Mental Health Data Analysis using Deep Learning
-*Jan 2025 – March 2025*
-- Developed AI-powered sentiment analysis system for mental health monitoring
-- Addressed class imbalance using advanced resampling techniques
-- Technologies: Python, NLTK, TensorFlow
-- **Published at IEEE 2025**
-
-#### Hybrid CNN-LSTM for Heart Disease Prediction
-*Aug 2024 – Nov 2024*
-- Achieved 90% accuracy using CNN-LSTM integration
-- Implemented SHAP analysis for feature interpretability
-- Technologies: TensorFlow, Keras, SHAP, Scikit-learn
-
-#### IPL Player Selection Using Bayesian Modeling
-*Nov 2024 – Jan 2025*
-- Analyzed player performance metrics using Bayesian models
-- Applied ANOVA for performance-based ranking
-- Technologies: Python, Pandas, Scikit-learn
-
-### 📜 Certifications
-- SWAYAM-NPTEL: Data Structures and Algorithm using Python (Sep 2024 - Nov 2024)
-- MATLAB Academy, MathWorks (Nov 2023 - Dec 2021)
-- Web Development, Coincent (Nov 2022 - Jan 2023)
-
 ### 📈 GitHub Activity
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=VimalDharshan&show_icons=true&theme=default&hide_border=true" height="165" alt="GitHub stats" />
