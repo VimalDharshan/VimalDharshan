@@ -1,39 +1,63 @@
-## Hi there 👋 It's me Vimal Dharshan
+<div align="center">
 
-M.Tech in Data Science, Amrita School of AI, Coimbatore
-<img align="right" width="370" height="290" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:c2410c&height=170&section=header&text=Vimal%20Dharshan&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=AI%20agents%20%7C%20RAG%20%7C%20Rust&descSize=18&descAlignY=60" alt="header" />
 
-- 🔭 Here's my [portfolio](https://vimaldharshann.web.app/)
-- 💼 Building AI-powered SaaS features — dashboards, WhatsApp automation, and interactive 3D web experiences
-- 🚀 Expanding into Data Engineering — Node.js, Rust, Databases & System Design
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C2410C&center=true&vCenter=true&width=640&lines=Building+AI-powered+SaaS+features;Production+AI+agents+and+RAG+in+Rust;Writing+a+14-part+series+on+LinkedIn)](https://github.com/VimalDharshan)
 
-### Social Presence
-[<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />](https://x.com/vimaldharshan_) <br /> [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/vimal-dharshan/) <br/> [<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/vimal-dharshan)
+[<img src="https://img.shields.io/badge/Portfolio-C2410C?style=for-the-badge&logo=firebase&logoColor=white" />](https://vimaldharshann.web.app/)
+[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/vimal-dharshan/)
+[<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />](https://x.com/vimaldharshan_)
 
-### 💻 I code in
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/python.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/tensorflow.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/numpy.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/pandas.png"/> <img height="50" width="50" src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/javascript.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/typescript.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/nodejs.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/rust-programming-language.png"/> <img height="50" src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white"/> <img height="50" src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white"/>
+</div>
 
-### 🛠️ IDE and Tools I Use
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/> <img height="50" src="https://img.shields.io/badge/Zed-084CCF?style=for-the-badge"/> <img height="50" src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge"/> <img height="50" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/> <img height="50" width="50" src="https://img.icons8.com/color/50/000000/git.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/github.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/power-bi.png"/>
+## About
 
-### 📊 Technical Skills
-- **Languages**: Python (NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, NLTK, Keras, SHAP), TypeScript, Rust, SQL, MATLAB
-- **Backend & APIs**: Node.js, Fastify, FastAPI
-- **Frontend**: React
-- **Data Tools**: Power BI, Tableau
-- **Development Tools**: VS Code, Zed, Antigravity, Jupyter Notebook, Git, GitHub
-- **Specializations**: Deep Learning, Machine Learning, Data Analysis, Data Engineering, System Design
+M.Tech in Data Science, Amrita School of AI, Coimbatore.
 
-### 📈 GitHub Activity
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VimalDharshan&show_icons=true&theme=default&hide_border=true" height="165" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=VimalDharshan&theme=default&hide_border=true" height="165" alt="GitHub streak stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VimalDharshan&theme=github-compact&hide_border=true" alt="Contribution graph" />
-</p>
+I build AI-powered SaaS features: dashboards, WhatsApp automation and interactive 3D web experiences. I'm now expanding into data engineering and moving the serving layer of AI systems to Rust: typed tool calls, local embeddings, hybrid search and streaming answers.
 
-### 💻 Workspace Spec
-<img height="30" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/> <img height="30" src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white"/> <img height="30" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+## Currently
 
----
+- Building a production-grade RAG service in Rust: hybrid retrieval, reranking, permissions-aware search, streaming cited answers, tracing and an eval harness. Graph retrieval is next.
+- Writing a 14-part series on LinkedIn about the design decisions behind it. [Follow along](https://www.linkedin.com/in/vimal-dharshan/)
+
+## Skills
+
+| Area | Stack |
+|---|---|
+| Languages | Python, TypeScript, Rust, SQL, MATLAB |
+| AI and data | NumPy, Pandas, Scikit-learn, TensorFlow, Keras, NLTK, SHAP, Power BI, Tableau |
+| Backend and APIs | Node.js, Fastify, FastAPI |
+| Frontend | React |
+| Focus | Deep learning, machine learning, data engineering, system design |
+| Tools | VS Code, Zed, Antigravity, Jupyter, Git, GitHub |
+
+## GitHub activity
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=VimalDharshan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&show=prs_merged,prs_merged_percentage,reviews" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VimalDharshan&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=VimalDharshan&theme=tokyonight&hide_border=true" alt="streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VimalDharshan&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+
+</div>
+
+## Recent pull requests and activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+## Contribution snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VimalDharshan/VimalDharshan/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VimalDharshan/VimalDharshan/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/VimalDharshan/VimalDharshan/output/github-snake.svg" />
+</picture>
+
+</div>
