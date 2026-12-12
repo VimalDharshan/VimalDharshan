@@ -23,7 +23,8 @@ Merged into [rust-genai](https://github.com/jeremychone/rust-genai), a Rust clie
 
 ### Research
 
-- *Mental Health Data Analysis using Deep Learning based Methods*, IEEE, 2025.
+- [*Mental Health Data Analysis using Deep learning based Methods*](https://ieeexplore.ieee.org/document/11167052), CONIT 2025, IEEE.
+- [*Machine Learning Classifiers for Disease Diagnosis Using Wrist Pulse Signal*](https://ieeexplore.ieee.org/document/11307835), i-PACT 2025, IEEE.
 
 ### Stack
 
