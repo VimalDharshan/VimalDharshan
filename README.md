@@ -3,12 +3,12 @@
   <img src="assets/header-light.svg" width="100%" alt="Vimal Dharshan N, AI Data Engineer. I build the data and retrieval systems behind AI products, and measure whether they work. Ingest, index, retrieve, answer, evaluate." />
 </picture>
 
-[Portfolio](https://vimaldharshann.web.app/) · [LinkedIn](https://www.linkedin.com/in/vimal-dharshan/) · [X](https://x.com/vimaldharshan_)
+[Portfolio](https://vimaldharshann.web.app/) · [LinkedIn](https://www.linkedin.com/in/vimal-dharshan-n/) · [X](https://x.com/vimaldharshan_)
 
 ### Now
 
 - **Building rag-rs**, a permissions-aware RAG engine in Rust: hybrid retrieval over Qdrant and tantivy, cited answers, and an eval suite in CI where any permission leak fails the build. Open-sourcing on 23 Dec 2026.
-- **Writing** [Building a production AI agent in Rust](https://www.linkedin.com/in/vimal-dharshan/), a LinkedIn series where every number comes from rag-rs.
+- **Writing** [Building a production AI agent in Rust](https://www.linkedin.com/in/vimal-dharshan-n/), a LinkedIn series where every number comes from rag-rs.
 - **Working** at Home Ideas Technologies on AI assistant search and the data pipelines that feed it.
 
 ### Open source
