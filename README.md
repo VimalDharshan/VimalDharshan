@@ -24,6 +24,10 @@ Merged into [rust-genai](https://github.com/jeremychone/rust-genai), a Rust clie
 | [#421](https://github.com/jeremychone/rust-genai/pull/421) | Fixes every OpenCode Go chat request failing with HTTP 400, by sending the required `x-opencode-session` header | Dec 2026 |
 | [#422](https://github.com/jeremychone/rust-genai/pull/422) | A Responses stream that is cut off now ends with an error instead of looking like a complete answer | Dec 2026 |
 
+### Certifications
+
+[![Google Cloud: Build a Data Warehouse with BigQuery](https://img.shields.io/badge/Google_Cloud-Build_a_Data_Warehouse_with_BigQuery-4285F4?logo=googlecloud&logoColor=white)](https://www.credly.com/badges/38fc8ad1-a337-4c0c-b78d-3c00d39adb9b/public_url)
+
 <div align="center">
 <sub>Currently writing a 14-part series on building production AI agents in Rust. <a href="https://www.linkedin.com/in/vimal-dharshan/">Follow along on LinkedIn</a>.</sub>
 </div>
