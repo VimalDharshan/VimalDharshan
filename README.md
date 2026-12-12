@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" width="100%" alt="Vimal Dharshan N, AI Data Engineer. I build the data and retrieval systems behind AI products, and measure whether they work. Ingest, index, retrieve, answer, evaluate." />
 </picture>
 
-[Portfolio](https://vimaldharshann.web.app/) · [LinkedIn](https://www.linkedin.com/in/vimal-dharshan-n/) · [X](https://x.com/vimaldharshan_)
+[Portfolio](https://vimaldharshan.oldschooltechy.in/) · [LinkedIn](https://www.linkedin.com/in/vimal-dharshan-n/) · [X](https://x.com/vimaldharshan_)
 
 ### Now
 
