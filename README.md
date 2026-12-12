@@ -14,6 +14,16 @@
 
 <img src="assets/stack.svg" width="100%" alt="Stack orbiting a Rust core: Python, TypeScript, SQL; agents and RAG, TensorFlow, Scikit-learn, Pandas, Power BI; axum, Node.js, FastAPI, React, Qdrant, PostgreSQL, Neo4j." />
 
+### Open source
+
+Merged into [rust-genai](https://github.com/jeremychone/rust-genai), a Rust client for many LLM providers:
+
+| PR | What it does | Merged |
+|---|---|---|
+| [#420](https://github.com/jeremychone/rust-genai/pull/420) | Lets custom OpenAI-compatible endpoints run without an API key (`AuthData::None`), for chat and embeddings | Dec 2026 |
+| [#421](https://github.com/jeremychone/rust-genai/pull/421) | Fixes every OpenCode Go chat request failing with HTTP 400, by sending the required `x-opencode-session` header | Dec 2026 |
+| [#422](https://github.com/jeremychone/rust-genai/pull/422) | A Responses stream that is cut off now ends with an error instead of looking like a complete answer | Dec 2026 |
+
 <div align="center">
 <sub>Currently writing a 14-part series on building production AI agents in Rust. <a href="https://www.linkedin.com/in/vimal-dharshan/">Follow along on LinkedIn</a>.</sub>
 </div>
