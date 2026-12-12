@@ -1,4 +1,4 @@
-# Refresh assets/pulse.svg using the local GitHub CLI login, then push if it changed.
+# Refresh assets/pulse-*.svg using the local GitHub CLI login, then push if it changed.
 # Run by a weekly Windows scheduled task. The token never leaves this machine.
 
 $repo = Split-Path -Parent $PSScriptRoot
@@ -15,7 +15,7 @@ try {
     python scripts/render_pulse.py
     if ($LASTEXITCODE -ne 0) { throw "render failed" }
 
-    git add assets/pulse.svg
+    git add assets/pulse-light.svg assets/pulse-dark.svg
     git diff --cached --quiet
     if ($LASTEXITCODE -ne 0) {
         git commit -m "Refresh merge heartbeat"
