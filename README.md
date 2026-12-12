@@ -16,7 +16,7 @@
 
 ### Open source
 
-Merged into [rust-genai](https://github.com/jeremychone/rust-genai), a Rust client for many LLM providers:
+Merged into [rust-genai](https://github.com/jeremychone/rust-genai), a Rust client for many LLM providers &nbsp;[![GitHub stars](https://img.shields.io/github/stars/jeremychone/rust-genai?style=social)](https://github.com/jeremychone/rust-genai)
 
 | PR | What it does | Merged |
 |---|---|---|
