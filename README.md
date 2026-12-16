@@ -7,7 +7,7 @@
 
 ### Now
 
-- **Building rag-rs**, a permissions-aware RAG engine in Rust: hybrid retrieval over Qdrant and tantivy, cited answers, and an eval suite in CI where any permission leak fails the build. Open-sourcing on 23 Dec 2026.
+- **Building [rag-rs](https://github.com/VimalDharshan/rag-rs)**, a permissions-aware RAG engine in Rust: hybrid retrieval over Qdrant and tantivy, cited answers, and an eval suite in CI where any permission leak fails the build. Now open source.
 - **Writing** [Building a production AI agent in Rust](https://www.linkedin.com/in/vimal-dharshan-n/), a LinkedIn series where every number comes from rag-rs.
 - **Working** at Home Ideas Technologies on AI assistant search and the data pipelines that feed it.
 
