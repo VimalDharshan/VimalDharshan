@@ -8,7 +8,7 @@
 ### Now
 
 - **Building [rag-rs](https://github.com/VimalDharshan/rag-rs)**, a permissions-aware RAG engine in Rust: hybrid retrieval over Qdrant and tantivy, cited answers, and an eval suite in CI where any permission leak fails the build. Now open source.
-- **Writing** [Building a production AI agent in Rust](https://www.linkedin.com/in/vimal-dharshan-n/), a LinkedIn series where every number comes from rag-rs.
+- **Wrote** [I built a RAG system in Rust and measured everything](https://www.linkedin.com/pulse/i-built-rag-system-rust-measured-everything-most-my-wins-n-hau8c/), the article that sums up my 14-part LinkedIn series on building a production AI agent in Rust. Every number comes from rag-rs.
 - **Working** at Home Ideas Technologies on AI assistant search and the data pipelines that feed it.
 
 ### Open source
