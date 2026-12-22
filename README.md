@@ -7,7 +7,8 @@
 
 ### Now
 
-- **Building [rag-rs](https://github.com/VimalDharshan/rag-rs)**, a permissions-aware RAG engine in Rust: hybrid retrieval over Qdrant and tantivy, cited answers, and an eval suite in CI where any permission leak fails the build. Now open source.
+- **Building crawlgate**, a production data pipeline for AI training data, in the open: Common Crawl in, versioned datasets out, with quality and eval gates that can refuse to publish. A 14-part LinkedIn series, one post every 2 days. Python, Dagster, Polars, DuckDB.
+- **Shipped [rag-rs](https://github.com/VimalDharshan/rag-rs)**, a permissions-aware RAG engine in Rust: hybrid retrieval over Qdrant and tantivy, cited answers, and an eval suite in CI where any permission leak fails the build. Open source since 16 Dec 2026.
 - **Wrote** [I built a RAG system in Rust and measured everything](https://www.linkedin.com/pulse/i-built-rag-system-rust-measured-everything-most-my-wins-n-hau8c/), the article that sums up my 14-part LinkedIn series on building a production AI agent in Rust. Every number comes from rag-rs.
 - **Working** at Home Ideas Technologies on AI assistant search and the data pipelines that feed it.
 
