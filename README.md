@@ -21,6 +21,7 @@ Merged into [rust-genai](https://github.com/jeremychone/rust-genai), a Rust clie
 | [#420](https://github.com/jeremychone/rust-genai/pull/420) | Lets custom OpenAI-compatible endpoints run without an API key (`AuthData::None`), for chat and embeddings | Dec 2026 |
 | [#421](https://github.com/jeremychone/rust-genai/pull/421) | Fixes every OpenCode Go chat request failing with HTTP 400, by sending the required `x-opencode-session` header | Dec 2026 |
 | [#422](https://github.com/jeremychone/rust-genai/pull/422) | A Responses stream that is cut off now ends with an error instead of looking like a complete answer | Dec 2026 |
+| [#437](https://github.com/jeremychone/rust-genai/pull/437) | A Gemini stream that stops without a finish reason now ends with an error instead of looking like a complete answer | Dec 2026 |
 
 ### Research
 
