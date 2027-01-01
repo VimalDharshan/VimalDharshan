@@ -5,7 +5,7 @@
 
 [Portfolio](https://vimaldharshan.oldschooltechy.in/) · [LinkedIn](https://www.linkedin.com/in/vimal-dharshan-n/) · [X](https://x.com/vimaldharshan_)
 
-**Open to AI Engineer and Data Engineer roles.** [Message me on LinkedIn](https://www.linkedin.com/in/vimal-dharshan-n/).
+[Message me on LinkedIn](https://www.linkedin.com/in/vimal-dharshan-n/).
 
 ### Now
 
