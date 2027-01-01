@@ -14,7 +14,7 @@
 
 ### Open source
 
-Merged into [rust-genai](https://github.com/jeremychone/rust-genai), a Rust client for many LLM providers &nbsp;[![GitHub stars](https://img.shields.io/github/stars/jeremychone/rust-genai?style=social)](https://github.com/jeremychone/rust-genai)
+Five merged pull requests to [rust-genai](https://github.com/jeremychone/rust-genai), a Rust multi-provider LLM library: keyless support for OpenAI-compatible and Responses endpoints, a fix for rejected OpenCode Go requests, and fixes for cut-off OpenAI and Gemini streams that looked like complete answers. &nbsp;[![GitHub stars](https://img.shields.io/github/stars/jeremychone/rust-genai?style=social)](https://github.com/jeremychone/rust-genai)
 
 | PR | What it does | Merged |
 |---|---|---|
@@ -22,6 +22,7 @@ Merged into [rust-genai](https://github.com/jeremychone/rust-genai), a Rust clie
 | [#421](https://github.com/jeremychone/rust-genai/pull/421) | Fixes every OpenCode Go chat request failing with HTTP 400, by sending the required `x-opencode-session` header | Dec 2026 |
 | [#422](https://github.com/jeremychone/rust-genai/pull/422) | A Responses stream that is cut off now ends with an error instead of looking like a complete answer | Dec 2026 |
 | [#437](https://github.com/jeremychone/rust-genai/pull/437) | A Gemini stream that stops without a finish reason now ends with an error instead of looking like a complete answer | Dec 2026 |
+| [#461](https://github.com/jeremychone/rust-genai/pull/461) | Chat and embeddings share one keyless check, and the Responses adapter now allows keyless endpoints too | Dec 2026 |
 
 ### Research
 
