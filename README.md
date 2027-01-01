@@ -5,10 +5,12 @@
 
 [Portfolio](https://vimaldharshan.oldschooltechy.in/) · [LinkedIn](https://www.linkedin.com/in/vimal-dharshan-n/) · [X](https://x.com/vimaldharshan_)
 
+**Open to AI Engineer and Data Engineer roles.** [Message me on LinkedIn](https://www.linkedin.com/in/vimal-dharshan-n/).
+
 ### Now
 
-- **Building crawlgate**, a production data pipeline for AI training data, in the open: Common Crawl in, versioned datasets out, with quality and eval gates that can refuse to publish. A 14-part LinkedIn series, one post every 2 days. Python, Dagster, Polars, DuckDB.
-- **Shipped [rag-rs](https://github.com/VimalDharshan/rag-rs)**, a permissions-aware RAG engine in Rust: hybrid retrieval over Qdrant and tantivy, cited answers, and an eval suite in CI where any permission leak fails the build. Open source since 16 Dec 2026.
+- **Building crawlgate**, a production-style data pipeline that turns Common Crawl text into AI training data. Python, Dagster, Polars, DuckDB. 43,205 pages so far on one machine; a forced rerun gave 10 of 10 byte-identical files, and it recovered 21,621 of 21,634 documents from a deliberately corrupted file where a plain gzip reader got 820. Written up in a 14-part LinkedIn series; the repo opens in week 5.
+- **Shipped [rag-rs](https://github.com/VimalDharshan/rag-rs)**, a permissions-aware RAG engine in Rust: hybrid retrieval over Qdrant and tantivy, cited answers, and a 60-question eval in CI where any permission leak fails the build. Hybrid search scored MRR@10 0.922 at a mean 81 ms; plain vector search tied it and the knowledge graph made results worse, and the README says so.
 - **Wrote** [I built a RAG system in Rust and measured everything](https://www.linkedin.com/pulse/i-built-rag-system-rust-measured-everything-most-my-wins-n-hau8c/), the article that sums up my 14-part LinkedIn series on building a production AI agent in Rust. Every number comes from rag-rs.
 - **Working** at Home Ideas Technologies on AI assistant search and the data pipelines that feed it.
 
@@ -32,19 +34,14 @@ Five merged pull requests to [rust-genai](https://github.com/jeremychone/rust-ge
 ### Stack
 
 **Languages** Rust · Python · SQL · TypeScript<br />
-**Data and retrieval** Qdrant · tantivy · PostgreSQL · Redis · Neo4j · BigQuery<br />
+**Data** Dagster · Polars · DuckDB · PostgreSQL · DynamoDB · Redis · BigQuery<br />
+**Retrieval** Qdrant · tantivy · Neo4j · RAG · LLM evaluation<br />
+**Cloud** AWS · Docker · GitHub Actions · CI/CD<br />
 **Services** axum · tokio · FastAPI · Node.js<br />
 **ML** TensorFlow · scikit-learn · Pandas
 
 ### Certifications
 
 [![Google Cloud: Build a Data Warehouse with BigQuery](https://img.shields.io/badge/Google_Cloud-Build_a_Data_Warehouse_with_BigQuery-4285F4?logo=googlecloud&logoColor=white)](https://www.credly.com/badges/38fc8ad1-a337-4c0c-b78d-3c00d39adb9b/public_url)
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg" />
-  <img src="assets/pulse-light.svg" width="100%" alt="Merged pull requests per day over the last 12 weeks, with totals." />
-</picture>
 
 <sub>M.Tech Data Science, Amrita School of AI.</sub>
